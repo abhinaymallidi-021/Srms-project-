@@ -1,0 +1,3 @@
+admin admin7777 ADMIN
+staff staff7777 STAFF
+user user7777 USER
